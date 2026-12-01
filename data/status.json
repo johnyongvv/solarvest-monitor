@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-01T14:43:13+08:00",
+ "last_checked": "2026-12-01T15:43:42+08:00",
  "by": "Hourly check",
  "result": "Check failed – KLSE Screener pages could not be fetched (fetch permission not granted; price and filings not read)",
  "last_price": null,
